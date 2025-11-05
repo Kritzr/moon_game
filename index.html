@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Half Moon - Google Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">HALF MOON</div>
+            <div class="moon-display" id="currentMoon">🌕</div>
+        </div>
+
+        <div class="instructions">
+            <p>You're playing against the Half Moon. You will each take turns placing moon cards on the board competing to score the most points.</p>
+        </div>
+
+        <div class="score-display">
+            <div class="score-item">
+                <span class="star">⭐</span>
+                <span id="playerScore">00</span>
+            </div>
+            <div class="score-item">
+                <span id="aiScore">00</span>
+                <span class="star">⭐</span>
+            </div>
+        </div>
+
+        <div class="board" id="board">
+            <div class="card" data-index="0"></div>
+            <div class="card" data-index="1"></div>
+            <div class="card" data-index="2"></div>
+            <div class="card" data-index="3"></div>
+            <div class="card" data-index="4"></div>
+            <div class="card" data-index="5"></div>
+            <div class="card" data-index="6"></div>
+            <div class="card" data-index="7"></div>
+            <div class="card" data-index="8"></div>
+        </div>
+
+        <div class="buttons">
+            <button id="newGameBtn" class="primary">New Game</button>
+            <button id="skipBtn" class="skip-btn">Skip</button>
+        </div>
+
+        <div class="month">October</div>
+        <div class="moonPhases" id="moonPhases">
+            <span class="phase">🌑</span>
+            <span class="phase">🌒</span>
+            <span class="phase">🌓</span>
+            <span class="phase">🌔</span>
+            <span class="phase">🌕</span>
+            <span class="phase">🌖</span>
+            <span class="phase">🌗</span>
+            <span class="phase">🌘</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
